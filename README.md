@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://victor-menjon.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-porfolio-noche.svg"><img src="assets/boton-porfolio-dia.svg" width="32%" alt="Ver mi porfolio"></picture></a>
   <a href="https://www.linkedin.com/in/v%C3%ADctor-menj%C3%B3n-fandos-925616293/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-noche.svg"><img src="assets/boton-linkedin-dia.svg" width="32%" alt="LinkedIn"></picture></a>
-  <a href="mailto:victormnjfan@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-correo-noche.svg"><img src="assets/boton-correo-dia.svg" width="32%" alt="Escríbeme a victormnjfan@gmail.com"></picture></a>
+  <a href="mailto:victormnjfan@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-correo-noche.svg"><img src="assets/boton-correo-dia.svg" width="32%" alt="Correo electrónico"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/datos-noche.svg"><img src="assets/datos-dia.svg" width="100%" alt="Tercer curso de Ingeniería Informática en la Universidad de Zaragoza, desde 2024. Vivo en Zaragoza y me gustan las webs, la IA, los juegos y la ciberseguridad. Doy clases particulares de Matemáticas y Física hasta 4.º de la ESO. Español nativo e inglés profesional."></picture>
@@ -25,9 +25,9 @@
 
 **Código abierto:** [Catastro Generator](https://github.com/Vimen1803/catastroMapaGenerator), [Triguero’s Barbershop](https://github.com/Vimen1803/trigueros-barbershop), [LA Spain](https://github.com/Vimen1803/laweb), [Werewolf Bot](https://github.com/Vimen1803/werewolfweb), [Complete Tourney](https://github.com/Vimen1803/CompleteTourney) y [Fiestas de Sástago 2026](https://github.com/Vimen1803/FiestasSastago2026).
 
-## Lenguajes y herramientas
+## Tecnologías
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-noche.svg"><img src="assets/tecnologias-dia.svg" width="100%" alt="Python, JavaScript, TypeScript, Java, Kotlin, C++, SQL, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Node.js, FastAPI, Django, MongoDB, MySQL, Godot, Android, Discord API, APIs de IA, Git, GitHub, Linux, Vercel, Ensamblador"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-noche.svg"><img src="assets/tecnologias-dia.svg" width="100%" alt="Lenguajes: Python, JavaScript, TypeScript, Java, Kotlin, C++, SQL, HTML, CSS, Ensamblador ARM. Web: React, Next.js, Tailwind CSS, Vite, Node.js, FastAPI, Django, Vercel. Juegos, apps y bots: Godot, Android, Discord API, APIs de IA. Datos y herramientas: MongoDB, MySQL, Git, GitHub, Linux."></picture>
 
 ## Mi año en GitHub
 
